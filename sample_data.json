@@ -1,0 +1,137 @@
+{
+  "tenant_id": "tenant_antarctic_league_001",
+  "tenant_name": "Antarctic Football League",
+  "last_synced_at": "2026-02-14T10:05:00Z",
+  "stories": [
+    {
+      "story_id": "story_123",
+      "story_title": "Last 5 meetings: Penguin FC vs Seals United",
+      "pages": [
+        {
+          "page_id": "page_1",
+          "type": "video",
+          "asset_url": "https://cdn.storyteller.com/assets/story_123/page_1.mp4",
+          "action": {
+            "cta": "Watch highlights",
+            "url": "https://antarcticfootballleague.com/match-report"
+          }
+        },
+        {
+          "page_id": "page_2",
+          "type": "image",
+          "asset_url": "https://cdn.storyteller.com/assets/story_123/page_2.jpg",
+          "action": {
+            "cta": "Buy tickets",
+            "url": "https://antarcticfootballleague.com/highlights"
+          }
+        }
+      ],
+      "context": {
+        "categories": [
+          "Penguin FC",
+          "Seals United",
+          "PFC v SU – 14/02/26"
+        ],
+        "tenant": "Antarctic Football League",
+        "publish_date": "2026-02-14"
+      }
+    },
+    {
+      "story_id": "story_124",
+      "story_title": "Matchday build-up: PFC v SU",
+      "pages": [
+        {
+          "page_id": "page_1",
+          "type": "image",
+          "asset_url": "https://cdn.storyteller.com/assets/story_124/page_1.jpg",
+          "action": {
+            "cta": "View lineup",
+            "url": "https://antarcticfootballleague.com/lineup"
+          }
+        },
+        {
+          "page_id": "page_2",
+          "type": "video",
+          "asset_url": "https://cdn.storyteller.com/assets/story_124/page_2.mp4",
+          "action": {
+            "cta": "Live match centre",
+            "url": "https://antarcticfootballleague.com/live"
+          }
+        }
+      ],
+      "context": {
+        "categories": [
+          "Penguin FC",
+          "Seals United",
+          "PFC v SU – 14/02/26",
+          "Matchday"
+        ],
+        "tenant": "Antarctic Football League",
+        "publish_date": "2026-02-14"
+      }
+    },
+    {
+      "story_id": "story_125",
+      "story_title": "Player of the Season: Waddle the Striker",
+      "pages": [
+        {
+          "page_id": "page_1",
+          "type": "image",
+          "asset_url": "https://cdn.storyteller.com/assets/story_125/page_1.jpg",
+          "action": {
+            "cta": "Read profile",
+            "url": "https://antarcticfootballleague.com/players/waddle"
+          }
+        },
+        {
+          "page_id": "page_2",
+          "type": "video",
+          "asset_url": "https://cdn.storyteller.com/assets/story_125/page_2.mp4"
+        }
+      ],
+      "context": {
+        "categories": [
+          "Player of the Season",
+          "Waddle",
+          "Penguin FC"
+        ],
+        "tenant": "Antarctic Football League",
+        "publish_date": "2026-02-14"
+      }
+    },
+    {
+      "story_id": "story_126",
+      "story_title": "Matchday preview: Penguin FC vs Seals United",
+      "pages": [
+        {
+          "page_id": "page_1",
+          "type": "image",
+          "asset_url": "https://cdn.storyteller.com/assets/story_126/page_1.jpg",
+          "action": {
+            "cta": "Read preview",
+            "url": "https://antarcticfootballleague.com/matchday-preview"
+          }
+        },
+        {
+          "page_id": "page_2",
+          "type": "video",
+          "asset_url": "https://cdn.storyteller.com/assets/story_126/page_2.mp4",
+          "action": {
+            "cta": "Watch matchday wrap",
+            "url": "https://antarcticfootballleague.com/watch-wrap"
+          }
+        }
+      ],
+      "context": {
+        "categories": [
+          "Matchday",
+          "Penguin FC",
+          "Seals United",
+          "Preview"
+        ],
+        "tenant": "Antarctic Football League",
+        "publish_date": "2026-02-14"
+      }
+    }
+  ]
+}

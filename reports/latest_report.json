@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-06-29T13:29:17Z",
+  "inputs": [
+    "sample_data.json"
+  ],
+  "files": [
+    {
+      "source_file": "sample_data.json",
+      "tenant_name": "Antarctic Football League",
+      "story_count": 4,
+      "results": [
+        {
+          "story_id": "story_123",
+          "title": "Last 5 meetings: Penguin FC vs Seals United",
+          "score": 75,
+          "status": "\u26a0\ufe0f  REVIEW",
+          "failed": [
+            "SE2",
+            "SE3"
+          ]
+        },
+        {
+          "story_id": "story_124",
+          "title": "Matchday build-up: PFC v SU",
+          "score": 100,
+          "status": "\u2705 PASS",
+          "failed": []
+        },
+        {
+          "story_id": "story_125",
+          "title": "Player of the Season: Waddle the Striker",
+          "score": 53,
+          "status": "\ud83d\udea8 FLAG",
+          "failed": [
+            "S1",
+            "S2",
+            "SE2",
+            "SE3"
+          ]
+        },
+        {
+          "story_id": "story_126",
+          "title": "Matchday preview: Penguin FC vs Seals United",
+          "score": 75,
+          "status": "\u26a0\ufe0f  REVIEW",
+          "failed": [
+            "SE2",
+            "SE3"
+          ]
+        }
+      ],
+      "summary": {
+        "passed": 1,
+        "review": 2,
+        "flagged": 1
+      }
+    }
+  ],
+  "total_stories": 4,
+  "totals": {
+    "passed": 1,
+    "review": 2,
+    "flagged": 1
+  },
+  "results": [
+    {
+      "story_id": "story_123",
+      "title": "Last 5 meetings: Penguin FC vs Seals United",
+      "score": 75,
+      "status": "\u26a0\ufe0f  REVIEW",
+      "failed": [
+        "SE2",
+        "SE3"
+      ]
+    },
+    {
+      "story_id": "story_124",
+      "title": "Matchday build-up: PFC v SU",
+      "score": 100,
+      "status": "\u2705 PASS",
+      "failed": []
+    },
+    {
+      "story_id": "story_125",
+      "title": "Player of the Season: Waddle the Striker",
+      "score": 53,
+      "status": "\ud83d\udea8 FLAG",
+      "failed": [
+        "S1",
+        "S2",
+        "SE2",
+        "SE3"
+      ]
+    },
+    {
+      "story_id": "story_126",
+      "title": "Matchday preview: Penguin FC vs Seals United",
+      "score": 75,
+      "status": "\u26a0\ufe0f  REVIEW",
+      "failed": [
+        "SE2",
+        "SE3"
+      ]
+    }
+  ]
+}
